@@ -20,7 +20,7 @@ Se utiliza la batimetria...
 
 se genera un pronóstico a 5 dias con las variables... en archivos netCDF 
 
-##Rutas del operativo
+## Rutas del operativo
 
 La ruta principal del operativo es /LUSTRE/OPERATIVO/OPERATIVO2/modelos/HYCOM
 
